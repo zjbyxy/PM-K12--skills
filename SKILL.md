@@ -40,6 +40,8 @@ Artifacts are organized **per requirement**: each requirement gets ONE top-level
 |---|---|---|
 | New requirement, PRD, prototype, flowchart, continue PRD work | `.agents/workflows/edu-pm-prd.md` | `[需求名]/需求文档/[需求名]-PRD.html`, `[需求名]/原型/[需求名]-prototype.html`, `[需求名]/流程图/[需求名]-flow.html`, `[需求名]/流程图/[需求名]-screenflow.html` (交互流程图, as needed) |
 | Demand discovery, user needs, competitive/product insight | `.agents/workflows/edu-pm-demand.md` | `[需求名]/需求挖掘/[需求名]-需求洞察.html` |
+| Advisory board, requirement validation (Yujun/Cagan/Torres), MVP slicing, prioritization | `.agents/workflows/edu-pm-advisory.md` | 立项评估纪要 / `[需求名]/立项评估/[需求名]-立项评估.md` |
+| Multi-role PRD review board (6 roles red-team critique before formal review) | `.agents/workflows/edu-pm-review.md` | 模拟评审报告 / `[需求名]/需求文档/[需求名]-评审报告.md` |
 | Acceptance checklist, test checklist, launch verification | `.agents/workflows/edu-pm-acceptance.md` | `[需求名]/验收清单/[需求名]-验收清单.html` |
 | Metrics, BI-style analysis, report from data | `.agents/workflows/edu-pm-data-analysis.md` | `[需求名]/数据分析/[需求名]-数据分析.html` |
 

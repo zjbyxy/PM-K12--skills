@@ -53,6 +53,8 @@ MAPPING = [
     # ── 用户会改的 ──
     ("workflows/edu-pm-prd.md",            ".agents/workflows/edu-pm-prd.md",            CUSTOM),
     ("workflows/edu-pm-demand.md",         ".agents/workflows/edu-pm-demand.md",         CUSTOM),
+    ("workflows/edu-pm-advisory.md",       ".agents/workflows/edu-pm-advisory.md",       CUSTOM),
+    ("workflows/edu-pm-review.md",         ".agents/workflows/edu-pm-review.md",         CUSTOM),
     ("workflows/edu-pm-acceptance.md",     ".agents/workflows/edu-pm-acceptance.md",     CUSTOM),
     ("workflows/edu-pm-data-analysis.md",  ".agents/workflows/edu-pm-data-analysis.md",  CUSTOM),
     ("templates/prd-content.html",         "scripts/prd-content.html",                   CUSTOM),
